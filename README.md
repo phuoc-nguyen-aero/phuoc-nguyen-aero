@@ -10,7 +10,7 @@ Working toward **guidance, navigation & control (GNC), avionics, and flight soft
 
 ## 🚀 Projects
 
-### 🎮 [Dead Silence](https://github.com/duyphuoc210976-jpg/dead-silence-game): UB Hackathon 2026
+### 🎮 [Dead Silence](https://github.com/phuoc-nguyen-aero/dead-silence-game): UB Hackathon 2026
 A 3D horror game controlled by your breathing. I designed and built the Godot game layer on top of a teammate's breath-detection model: reach four stations and "type" codes with inhales and exhales while a creature hunts you by sound.
 
 **Stack:** Godot 4 (GDScript), microphone input, breath-code protocol
