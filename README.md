@@ -20,11 +20,6 @@ ESP32 + 6-axis IMU. Logging raw gyro/accel data at ~100 Hz, calibrating gyro bia
 
 **Stack:** C++ (ESP32), Python
 
-### 🦾 C.L.A.N.K.E.R: Camera-Linked Modular Robotic Arm (team project)
-Remote-controlled robotic arm on an XY rail with swappable toolheads and a magnified camera feed for precision work. 7-person ME/CS/EE team; I'm on the mechanical side.
-
-**Stack:** SolidWorks, servo actuation
-
 ### 📝 AIAA conference paper (in preparation, 2027)
 
 ---
@@ -32,7 +27,7 @@ Remote-controlled robotic arm on an XY rail with swappable toolheads and a magni
 ## 🛠️ Tools
 **Programming:** C++ · Python · MATLAB
 
-**Hardware:** Arduino · ESP32 · IMUs · servos
+**Hardware:** Arduino · ESP32 · IMUs
 
 **CAD / Analysis:** SolidWorks · ANSYS (learning)
 
